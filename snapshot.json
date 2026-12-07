@@ -1,9 +1,9 @@
 {
   "documents": {
     "现货统计": {
-      "content_bytes": 13817,
+      "content_bytes": 13594,
       "extractor": "tencent-sheet-v2",
-      "fingerprint": "4f9faabdccaf1b4f9797f40a73e22d10fbedc45c3f1e66a38aa4ede60dc43430"
+      "fingerprint": "1516974895485fcae7f464829e0c3fd88ff69671ea29a759c4fef96f01f78f4a"
     },
     "短线统计": {
       "content_bytes": 9894,
