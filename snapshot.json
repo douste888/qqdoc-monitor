@@ -6,9 +6,9 @@
       "fingerprint": "1516974895485fcae7f464829e0c3fd88ff69671ea29a759c4fef96f01f78f4a"
     },
     "短线统计": {
-      "content_bytes": 9884,
+      "content_bytes": 10430,
       "extractor": "tencent-sheet-v2",
-      "fingerprint": "cd56ff7427209573cb1d8180f90286619444198d53ae39d7403abc555cd723a3"
+      "fingerprint": "27f72221988a5097dd5080e7f4535865a9eb083135ee3ae724c5ad924ae683f2"
     }
   },
   "version": 2
